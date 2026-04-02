@@ -1,0 +1,6 @@
+[submodule "nanochat"]
+	path = nanochat
+	url = https://github.com/ai-secretagent/nanochat.git
+[submodule "autoresearch"]
+	path = autoresearch
+	url = https://github.com/ai-secretagent/autoresearch.git
